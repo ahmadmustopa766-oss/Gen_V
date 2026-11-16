@@ -1,0 +1,93 @@
+
+// soal ke-1
+function cekBilangan(angka) {
+  if (angka > 0) {
+    console.log(angka + " adalah bilangan Positif");
+  } else if (angka < 0) {
+    console.log(angka + " adalah bilangan Negatif");
+  } else {
+    console.log(angka + " adalah bilangan Nol");
+  }
+}
+
+// Uji coba:
+cekBilangan(10);  // Output: 10 adalah bilangan Positif
+cekBilangan(-5);  // Output: -5 adalah bilangan Negatif
+cekBilangan(0);   // Output: 0 adalah bilangan Nol
+
+// soal ke_2
+    function cariTerbesar(a, b, c) {
+  if (a >= b && a >= c) {
+    console.log(a + " adalah bilangan terbesar.");
+  } else if (b >= a && b >= c) {
+    console.log(b + " adalah bilangan terbesar.");
+  } else {
+    console.log(c + " adalah bilangan terbesar.");
+  }
+}
+
+// Uji coba:
+cariTerbesar(15, 8, 20); // Output: 20 adalah bilangan terbesar.
+cariTerbesar(10, 10, 5); // Output: 10 adalah bilangan terbesar.
+
+// soal ke_3
+  function tentukanPredikat(nilai) {
+  let predikat;
+  
+  if (nilai >= 90 && nilai <= 100) {
+    predikat = "A";
+  } else if (nilai >= 80 && nilai < 90) {
+    predikat = "B";
+  } else if (nilai >= 70 && nilai < 80) {
+    predikat = "C";
+  } else if (nilai >= 0 && nilai < 70) {
+    predikat = "D";
+  } else {
+    predikat = "Nilai tidak valid"; // Jika nilai minus atau lebih dari 100
+  }
+  
+  console.log("Nilai: " + nilai + " | Predikat: " + predikat);
+}
+
+// Uji coba:
+tentukanPredikat(85); // Output: Nilai: 85 | Predikat: B
+tentukanPredikat(92); // Output: Nilai: 92 | Predikat: A
+tentukanPredikat(60); // Output: Nilai: 60 | Predikat: D
+
+// soal ke_4
+  function cekHari(angkaHari) {
+  let namaHari;
+  
+  switch (angkaHari) {
+    case 1:
+      namaHari = "Senin";
+      break;
+    case 2:
+      namaHari = "Selasa";
+      break;
+    case 3:
+      namaHari = "Rabu";
+      break;
+    case 4:
+      namaHari = "Kamis";
+      break;
+    case 5:
+      namaHari = "Jumat";
+      break;
+    case 6:
+      namaHari = "Sabtu";
+      break;
+    case 7:
+      namaHari = "Minggu";
+      break;
+    default:
+      namaHari = "Angka tidak valid. Masukkan angka 1 sampai 7.";
+  }
+  
+  console.log("Hari ke-" + angkaHari + " adalah " + namaHari);
+}
+
+// Uji coba:
+cekHari(1); // Output: Hari ke-1 adalah Senin
+cekHari(5); // Output: Hari ke-5 adalah Jumat
+cekHari(9); // Output: Hari ke-9 adalah Angka tidak valid. Masukkan angka 1 sampai 7.
